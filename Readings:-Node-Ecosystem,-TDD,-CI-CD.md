@@ -1,0 +1,1 @@
+this reading talk about exactly is npm all we used npm but how many of us know what exactly is it? npm is way to share coding developer to another to solve specific problem bi extract the specific package from npm the package is JSON file has some data can run the module what you require it, this way can help the developer with problems
