@@ -1,0 +1,1 @@
+this read talk about CRUD which kind of representational of website also kind of request from client to (CREATE,DELETE, UPDATE, READ)
