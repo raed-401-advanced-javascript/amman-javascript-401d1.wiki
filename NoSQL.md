@@ -1,0 +1,1 @@
+Relational databases were introduced into the 1970s to allow applications to store data through standard data modeling and query language (Structured Query Language, or SQL). At the time, storage was expensive and data schemas were fairly simple and straightforward.
