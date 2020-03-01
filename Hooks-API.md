@@ -1,0 +1,1 @@
+This topic talks about how to extract data from API using the hook method in react which is new method let you use set state out of the class by declaring a regular function our less code we write it will increase the speed of our app you can also fetch data from API by using fetch function with Async operation until get data 
